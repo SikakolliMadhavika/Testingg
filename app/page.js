@@ -46,6 +46,7 @@ export default function ContainersPage() {
   return (
     <div className="min-h-screen bg-gray-100 flex flex-col items-center justify-center">
       <div className="w-full max-w-md">
+        <p>Hello world</p>
         {containers.map((container, index) => (
           <div
             key={container.id}
